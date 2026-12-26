@@ -5,6 +5,12 @@ Typescript modules and services of AI Suite used by the rest of the application:
 
 Newest version first. Each release has a `## <version>` heading, the release workflow reads it (release notes, version check).
 
+## 3.1.1 - 26/12/2026
+Maintenance release, the code of the library is the same as in 3.0.1 (3.1.0 was not published).
+- built and tested with Angular 22.3.4, peerDependencies unchanged (Angular `>=21 <23`, rxjs `^7.4.0`)
+- development packages updated to their latest version, TypeScript stays at 6.0 as required by Angular 22
+- demo application can be built as a single JavaScript file (`npm run publish`)
+
 ## 3.0.1 - 29/09/2026
 First version published on npm, it includes the changes of 3.0.0 below.
 - `LanguageService.switchLingua(lingua, uiLanguageJS)` changes the operation language at run time (labels of the previous language are dropped)
